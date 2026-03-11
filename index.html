@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Indus IT Solution – Professional laptop repair, computer repair, screen replacement, data recovery & IT services at affordable prices. Same day repair available.">
+    <meta name="keywords"
+        content="laptop repair near me, computer repair service, laptop screen replacement, data recovery service, laptop repair shop, motherboard repair, SSD upgrade, virus removal">
+    <meta name="author" content="Indus IT Solution">
+    <meta property="og:title" content="Indus IT Solution – Fast & Reliable Laptop Repair Services">
+    <meta property="og:description"
+        content="Professional Laptop & Computer Repair at Affordable Prices. Same day repair, genuine parts, expert technicians.">
+    <title>Indus IT Solution | Laptop & Computer Repair Service Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919999999999?text=Hello! I need laptop repair service." class="wa-float" target="_blank"
+        title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" onclick="showPage('home')">
+                <div class="logo-icon"><i class="fas fa-microchip"></i></div>
+                <div>
+                    <div class="logo-text">Indus IT Solution</div>
+                    <div class="logo-sub">Repair · Upgrade · Recover</div>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+                <li><a href="#" onclick="showPage('about')" id="nav-about">About</a></li>
+                <li><a href="#" onclick="showPage('services')" id="nav-services">Services</a></li>
+                <li><a href="#" onclick="showPage('blog')" id="nav-blog">Blog</a></li>
+                <li><a href="#" onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+                <li><a href="#" onclick="showPage('booking')" class="nav-cta">Book Repair</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#" onclick="showPage('home');closeMobile()">🏠 Home</a>
+        <a href="#" onclick="showPage('about');closeMobile()">ℹ️ About Us</a>
+        <a href="#" onclick="showPage('services');closeMobile()">🔧 Services</a>
+        <a href="#" onclick="showPage('blog');closeMobile()">📝 Blog</a>
+        <a href="#" onclick="showPage('contact');closeMobile()">📞 Contact</a>
+        <a href="#" onclick="showPage('booking');closeMobile()">📋 Book Repair</a>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════ HOME PAGE -->
+    <div id="home-page" class="page-section active">
+
+        <!-- HERO -->
+        <section id="home"
+            style="min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:80px;">
+            <div class="hero-bg"></div>
+            <div class="circuit-grid"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="container">
+                <div class="grid-2">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <div class="hero-badge-dot"></div>
+                            <span>Now Open · Same Day Repair</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Fast & Reliable<br>
+                            <span class="line2">Laptop Repair</span>
+                            Services
+                        </h1>
+                        <p class="hero-sub">Professional Laptop & Computer Repair at Affordable Prices. Trusted by
+                            thousands of customers across the city.</p>
+                        <div class="hero-btns">
+                            <a href="#" onclick="showPage('booking')" class="btn btn-primary"><i
+                                    class="fas fa-tools"></i> Book Repair</a>
+                            <a href="tel:+919999999999" class="btn btn-secondary"><i class="fas fa-phone"></i> Call
+                                Now</a>
+                            <a href="#" onclick="showPage('booking')" class="btn btn-outline"><i
+                                    class="fas fa-stethoscope"></i> Free Diagnosis</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-num">5K<span>+</span></div>
+                                <div class="stat-label">Devices Repaired</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num">8<span>+</span></div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num">98<span>%</span></div>
+                                <div class="stat-label">Satisfaction Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-device-card">
+                            <div class="floating-chip chip-1"><i class="fas fa-shield-alt"></i> Genuine Parts</div>
+                            <div class="floating-chip chip-2"><i class="fas fa-clock"></i> Same Day</div>
+                            <i class="fas fa-laptop-code device-icon-main"></i>
+                            <div class="device-metrics">
+                                <div class="metric-box">
+                                    <div class="metric-val">30 Min</div>
+                                    <div class="metric-lab">Avg. Diagnosis</div>
+                                </div>
+                                <div class="metric-box">
+                                    <div class="metric-val">₹299</div>
+                                    <div class="metric-lab">Starting Price</div>
+                                </div>
+                                <div class="metric-box">
+                                    <div class="metric-val">90 Day</div>
+                                    <div class="metric-lab">Warranty</div>
+                                </div>
+                                <div class="metric-box">
+                                    <div class="metric-val">24/7</div>
+                                    <div class="metric-lab">Support</div>
+                                </div>
+                            </div>
+                            <div class="repair-status">
+                                <div class="status-dot"></div>
+                                <div class="status-text">Technicians Available Now</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <div class="highlights">
+            <div class="container">
+                <div class="highlights-inner">
+                    <div class="highlight-item reveal">
+                        <div class="hl-icon"><i class="fas fa-bolt"></i></div>
+                        <div>
+                            <div class="hl-title">Same Day Repair</div>
+                            <div class="hl-desc">Most repairs done within hours</div>
+                        </div>
+                    </div>
+                    <div class="hl-divider"></div>
+                    <div class="highlight-item reveal reveal-delay-1">
+                        <div class="hl-icon"><i class="fas fa-tag"></i></div>
+                        <div>
+                            <div class="hl-title">Affordable Pricing</div>
+                            <div class="hl-desc">No hidden charges, upfront quotes</div>
+                        </div>
+                    </div>
+                    <div class="hl-divider"></div>
+                    <div class="highlight-item reveal reveal-delay-2">
+                        <div class="hl-icon"><i class="fas fa-user-cog"></i></div>
+                        <div>
+                            <div class="hl-title">Expert Technicians</div>
+                            <div class="hl-desc">Certified & experienced team</div>
+                        </div>
+                    </div>
+                    <div class="hl-divider"></div>
+                    <div class="highlight-item reveal reveal-delay-3">
+                        <div class="hl-icon"><i class="fas fa-certificate"></i></div>
+                        <div>
+                            <div class="hl-title">Genuine Spare Parts</div>
+                            <div class="hl-desc">OEM quality components only</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SERVICES OVERVIEW -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Our Services</div>
+                    <h2 class="section-title">Complete IT Repair <span>Solutions</span></h2>
+                    <p class="section-subtitle">From screen replacements to data recovery — we handle every type of
+                        laptop and computer issue.</p>
+                </div>
+                <div class="grid-4">
+                    <div class="service-card reveal">
+                        <div class="svc-icon"><i class="fas fa-laptop"></i></div>
+                        <div class="svc-title">Laptop Repair</div>
+                        <div class="svc-desc">Motherboard, power issues, overheating and all hardware faults fixed by
+                            experts.</div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card reveal reveal-delay-1">
+                        <div class="svc-icon"><i class="fas fa-desktop"></i></div>
+                        <div class="svc-title">Computer Repair</div>
+                        <div class="svc-desc">Desktop PC repairs, upgrades, and maintenance for home and office systems.
+                        </div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card reveal reveal-delay-2">
+                        <div class="svc-icon"><i class="fas fa-tv"></i></div>
+                        <div class="svc-title">Screen Replacement</div>
+                        <div class="svc-desc">Cracked, flickering or dead displays replaced with genuine OEM quality
+                            screens.</div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card reveal reveal-delay-3">
+                        <div class="svc-icon"><i class="fas fa-database"></i></div>
+                        <div class="svc-title">Data Recovery</div>
+                        <div class="svc-desc">Recover deleted files, corrupted drives and failed hard disk data safely.
+                        </div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="svc-icon"><i class="fas fa-shield-virus"></i></div>
+                        <div class="svc-title">Virus Removal</div>
+                        <div class="svc-desc">Deep scan and complete removal of malware, ransomware and spyware.</div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card reveal reveal-delay-1">
+                        <div class="svc-icon"><i class="fas fa-memory"></i></div>
+                        <div class="svc-title">Hardware Upgrade</div>
+                        <div class="svc-desc">SSD installation, RAM upgrade, battery replacement and thermal paste
+                            renewal.</div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card reveal reveal-delay-2">
+                        <div class="svc-icon"><i class="fas fa-network-wired"></i></div>
+                        <div class="svc-title">Networking</div>
+                        <div class="svc-desc">WiFi setup, office LAN installation, and network troubleshooting services.
+                        </div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card reveal reveal-delay-3">
+                        <div class="svc-icon"><i class="fas fa-print"></i></div>
+                        <div class="svc-title">Printer Repair</div>
+                        <div class="svc-desc">All brands of printers serviced — inkjet, laser, cartridge replacement and
+                            more.</div>
+                        <a href="#" onclick="showPage('services')" class="svc-link">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div style="text-align:center;margin-top:36px;">
+                    <a href="#" onclick="showPage('services')" class="btn btn-primary"><i class="fas fa-list"></i> View
+                        All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY (Before/After) -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Our Work</div>
+                    <h2 class="section-title">Before & After <span>Gallery</span></h2>
+                    <p class="section-subtitle">See the quality of our repair work — from water damaged boards to
+                        shattered screens.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal"><i class="fas fa-laptop"></i><span>Screen Repair</span></div>
+                    <div class="gallery-item reveal reveal-delay-1"><i class="fas fa-microchip"></i><span>Board
+                            Repair</span></div>
+                    <div class="gallery-item reveal reveal-delay-2"><i class="fas fa-hdd"></i><span>SSD Upgrade</span>
+                    </div>
+                    <div class="gallery-item reveal reveal-delay-3"><i class="fas fa-keyboard"></i><span>Key
+                            Replacement</span></div>
+                    <div class="gallery-item reveal"><i class="fas fa-battery-three-quarters"></i><span>Battery
+                            Fix</span></div>
+                    <div class="gallery-item reveal reveal-delay-1"><i class="fas fa-fan"></i><span>Cooling Fix</span>
+                    </div>
+                    <div class="gallery-item reveal reveal-delay-2"><i class="fas fa-plug"></i><span>Port Repair</span>
+                    </div>
+                    <div class="gallery-item reveal reveal-delay-3"><i class="fas fa-water"></i><span>Water
+                            Damage</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Testimonials</div>
+                    <h2 class="section-title">What Our <span>Customers</span> Say</h2>
+                    <p class="section-subtitle">Over 5,000 happy customers trust Indus IT Solution for their device
+                        repairs.</p>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card reveal">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">My laptop screen was completely shattered and they replaced it within 3
+                            hours with a genuine panel. Extremely fast service and the price was very reasonable. Highly
+                            recommended!</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#1e5fc4,#0a1628);">RS
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Rahul Sharma</div>
+                                <div class="reviewer-type">Student, IIT Kanpur</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal reveal-delay-1">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">Had a motherboard failure on my office laptop. The team diagnosed the
+                            problem within 30 minutes and fixed it the next day. Professional, honest, and the 90-day
+                            warranty gives peace of mind.</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#ff6b1a,#a83400);">PK
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Priya Kapoor</div>
+                                <div class="reviewer-type">Manager, IT Company</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal reveal-delay-2">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">Lost all my project files due to hard disk crash. Indus IT Solution
+                            recovered 98% of my data within 24 hours. Absolutely amazing data recovery service. Worth
+                            every rupee!</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#10b981,#065f46);">AM
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Amit Mishra</div>
+                                <div class="reviewer-type">Freelancer & Designer</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal">
+                        <div class="stars">★★★★☆</div>
+                        <p class="review-text">Got my laptop upgraded with SSD and additional RAM. Now it boots in under
+                            10 seconds! The difference is night and day. Great advice from the technical team on which
+                            parts to choose.</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#8b5cf6,#4c1d95);">SG
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Sunita Gupta</div>
+                                <div class="reviewer-type">Home User</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal reveal-delay-1">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">They set up the complete network infrastructure for our office — 20
+                            systems, server, WiFi. Extremely clean cabling and zero downtime since installation. Our
+                            go-to IT partner now.</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#f59e0b,#92400e);">VT
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Vikram Tiwari</div>
+                                <div class="reviewer-type">Business Owner</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card reveal reveal-delay-2">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">Virus had completely corrupted my Windows. They reinstalled everything,
+                            removed the malware, and set up proper antivirus protection. Very knowledgeable staff and
+                            honest pricing. Will return!</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#ec4899,#831843);">NK
+                            </div>
+                            <div>
+                                <div class="reviewer-name">Neha Khanna</div>
+                                <div class="reviewer-type">Teacher & Blogger</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">FAQ</div>
+                    <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+                </div>
+                <div style="max-width:760px;">
+                    <div class="faq-item reveal">
+                        <div class="faq-q" onclick="toggleFaq(this)">How long does a typical laptop repair take? <i
+                                class="fas fa-chevron-down"></i></div>
+                        <div class="faq-a">Most common repairs like screen replacement, keyboard replacement, virus
+                            removal, and software issues are completed same day within 2–4 hours. Complex repairs like
+                            motherboard rework may take 24–48 hours. We always provide an estimated timeline before
+                            starting.</div>
+                    </div>
+                    <div class="faq-item reveal reveal-delay-1">
+                        <div class="faq-q" onclick="toggleFaq(this)">Do you offer a warranty on repairs? <i
+                                class="fas fa-chevron-down"></i></div>
+                        <div class="faq-a">Yes! We provide a 90-day warranty on all hardware repairs and replaced
+                            components. Software-related services come with a 30-day support guarantee. If the same
+                            issue recurs within the warranty period, we fix it at no extra charge.</div>
+                    </div>
+                    <div class="faq-item reveal reveal-delay-2">
+                        <div class="faq-q" onclick="toggleFaq(this)">What brands of laptops do you repair? <i
+                                class="fas fa-chevron-down"></i></div>
+                        <div class="faq-a">We repair all major laptop brands including Dell, HP, Lenovo, Asus, Acer,
+                            Apple MacBook, Toshiba, Samsung, MSI, Razer, and more. Our technicians are trained to work
+                            on both Windows and macOS systems.</div>
+                    </div>
+                    <div class="faq-item reveal reveal-delay-3">
+                        <div class="faq-q" onclick="toggleFaq(this)">Is there a charge for diagnosis? <i
+                                class="fas fa-chevron-down"></i></div>
+                        <div class="faq-a">Basic diagnosis is completely FREE. We inspect your device, identify the
+                            problem, and give you a detailed quote before any work begins. You only pay if you decide to
+                            proceed with the repair. No hidden charges ever.</div>
+                    </div>
+                    <div class="faq-item reveal">
+                        <div class="faq-q" onclick="toggleFaq(this)">Can you come to my location for repair? <i
+                                class="fas fa-chevron-down"></i></div>
+                        <div class="faq-a">Yes, we offer on-site repair services for corporate clients and AMC customers
+                            within the city. For individual customers, we also offer doorstep pickup and drop service.
+                            Contact us to schedule a visit or pickup.</div>
+                    </div>
+                    <div class="faq-item reveal reveal-delay-1">
+                        <div class="faq-q" onclick="toggleFaq(this)">Do you use original spare parts? <i
+                                class="fas fa-chevron-down"></i></div>
+                        <div class="faq-a">We use only OEM-quality genuine spare parts for all replacements. We believe
+                            in transparency — we show you the part before installing it. While we can also source
+                            economical compatible parts upon request, our default is always genuine quality components.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BAND -->
+        <div class="cta-band">
+            <div class="container">
+                <h2 class="cta-title">Need Laptop Repair? Contact <span>Indus IT Solution</span> Today!</h2>
+                <p class="cta-sub">Don't let a broken laptop slow you down. Get a FREE diagnosis and same-day repair
+                    from our expert technicians.</p>
+                <div class="cta-btns">
+                    <a href="#" onclick="showPage('booking')" class="btn btn-primary"><i class="fas fa-tools"></i> Book
+                        Repair Now</a>
+                    <a href="tel:+919999999999" class="btn btn-secondary"><i class="fas fa-phone"></i> +91 99999
+                        99999</a>
+                    <a href="https://wa.me/919999999999" class="btn btn-outline" target="_blank"><i
+                            class="fab fa-whatsapp"></i> WhatsApp Us</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- END HOME PAGE -->
+
+    <!-- ═══════════════════════════════════════════════ ABOUT PAGE -->
+    <div id="about-page" class="page-section">
+        <div
+            style="padding-top:80px;min-height:200px;background:linear-gradient(180deg,rgba(30,95,196,0.1),transparent);display:flex;align-items:center;">
+            <div class="container" style="padding:60px 24px 40px;">
+                <div class="section-tag">About Us</div>
+                <h1 class="section-title">About <span>Indus IT Solution</span></h1>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="about-text">
+                        <div class="section-tag">Our Story</div>
+                        <h2 class="section-title" style="font-size:2rem;margin-bottom:20px;">Trusted Repair Partner
+                            <span>Since 2016</span>
+                        </h2>
+                        <p>Indus IT Solution was founded with a single mission: to provide honest, expert, and
+                            affordable IT repair services to students, home users, and businesses alike. Over the past
+                            8+ years, we have grown from a small repair shop to a full-service IT solutions center
+                            trusted by thousands of customers.</p>
+                        <p>Our team of certified technicians brings deep expertise across all major laptop and computer
+                            brands. We believe in transparency — every repair starts with a FREE diagnosis and a clear,
+                            upfront quote. No surprises, no hidden fees.</p>
+                        <p>Whether it's a cracked screen, a failing hard drive, a slow system, or a complex network
+                            setup — Indus IT Solution has the tools, knowledge, and dedication to get your devices back
+                            in peak condition.</p>
+                        <div class="about-points">
+                            <div class="about-point">
+                                <div class="ap-icon"><i class="fas fa-award"></i></div>
+                                <div>
+                                    <div class="ap-title">Certified & Skilled Technicians</div>
+                                    <div class="ap-desc">Our team holds industry certifications and undergoes regular
+                                        training on latest hardware.</div>
+                                </div>
+                            </div>
+                            <div class="about-point">
+                                <div class="ap-icon"><i class="fas fa-bolt"></i></div>
+                                <div>
+                                    <div class="ap-title">Fast Turnaround Time</div>
+                                    <div class="ap-desc">We respect your time. Most repairs completed same day with
+                                        real-time status updates.</div>
+                                </div>
+                            </div>
+                            <div class="about-point">
+                                <div class="ap-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                                <div>
+                                    <div class="ap-title">Honest & Transparent Pricing</div>
+                                    <div class="ap-desc">Fixed, upfront quotes before work begins. No hidden charges,
+                                        ever.</div>
+                                </div>
+                            </div>
+                            <div class="about-point">
+                                <div class="ap-icon"><i class="fas fa-star"></i></div>
+                                <div>
+                                    <div class="ap-title">Customer Satisfaction First</div>
+                                    <div class="ap-desc">Our 98% satisfaction rate and 5-star reviews speak for the
+                                        quality we deliver consistently.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-img-box">
+                        <div class="about-big-icon"><i class="fas fa-laptop-code"></i></div>
+                        <div class="about-stats">
+                            <div class="astat">
+                                <div class="astat-num">5000+</div>
+                                <div class="astat-label">Devices Repaired</div>
+                            </div>
+                            <div class="astat">
+                                <div class="astat-num">8+</div>
+                                <div class="astat-label">Years in Business</div>
+                            </div>
+                            <div class="astat">
+                                <div class="astat-num">98%</div>
+                                <div class="astat-label">Satisfaction Rate</div>
+                            </div>
+                            <div class="astat">
+                                <div class="astat-num">12+</div>
+                                <div class="astat-label">Expert Technicians</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Vision -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="service-detail">
+                        <div class="sd-header">
+                            <div class="sd-icon"><i class="fas fa-bullseye"></i></div>
+                            <div>
+                                <div class="sd-title">Our Mission</div>
+                            </div>
+                        </div>
+                        <p style="color:var(--gray);line-height:1.8;">To deliver fast, reliable, and affordable IT
+                            repair and maintenance services that empower individuals and businesses to stay productive.
+                            We are committed to using genuine parts, skilled labor, and transparent practices to earn
+                            the long-term trust of every customer we serve.</p>
+                    </div>
+                    <div class="service-detail">
+                        <div class="sd-header">
+                            <div class="sd-icon"><i class="fas fa-eye"></i></div>
+                            <div>
+                                <div class="sd-title">Our Vision</div>
+                            </div>
+                        </div>
+                        <p style="color:var(--gray);line-height:1.8;">To become the most trusted IT service and repair
+                            center in the region — known for technical excellence, customer care, and innovative
+                            solutions. We envision a future where every customer, from student to enterprise, has access
+                            to world-class IT support at fair and transparent prices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technicians -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag">Our Team</div>
+                    <h2 class="section-title">Meet Our <span>Technicians</span></h2>
+                </div>
+                <div class="grid-4">
+                    <div class="tech-card">
+                        <div class="tech-avatar" style="background:linear-gradient(135deg,#1e5fc4,#0a1628);">AK</div>
+                        <div class="tech-name">Arjun Kumar</div>
+                        <div class="tech-role">Senior Hardware Engineer</div>
+                        <div class="tech-exp">8 Years Experience</div>
+                        <div class="tech-skills">
+                            <span class="skill-tag">Motherboard</span>
+                            <span class="skill-tag">CPU</span>
+                            <span class="skill-tag">Soldering</span>
+                        </div>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-avatar" style="background:linear-gradient(135deg,#ff6b1a,#a83400);">RS</div>
+                        <div class="tech-name">Ravi Singh</div>
+                        <div class="tech-role">Display & Screen Specialist</div>
+                        <div class="tech-exp">6 Years Experience</div>
+                        <div class="tech-skills">
+                            <span class="skill-tag">LCD/LED</span>
+                            <span class="skill-tag">Digitizer</span>
+                            <span class="skill-tag">GPU</span>
+                        </div>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-avatar" style="background:linear-gradient(135deg,#10b981,#065f46);">MP</div>
+                        <div class="tech-name">Mohit Pandey</div>
+                        <div class="tech-role">Software & Data Specialist</div>
+                        <div class="tech-exp">5 Years Experience</div>
+                        <div class="tech-skills">
+                            <span class="skill-tag">Windows</span>
+                            <span class="skill-tag">Data Recovery</span>
+                            <span class="skill-tag">Networking</span>
+                        </div>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-avatar" style="background:linear-gradient(135deg,#8b5cf6,#4c1d95);">SK</div>
+                        <div class="tech-name">Sandeep Keshari</div>
+                        <div class="tech-role">Network & Infrastructure Lead</div>
+                        <div class="tech-exp">7 Years Experience</div>
+                        <div class="tech-skills">
+                            <span class="skill-tag">LAN/WAN</span>
+                            <span class="skill-tag">WiFi</span>
+                            <span class="skill-tag">Server</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════ SERVICES PAGE -->
+    <div id="services-page" class="page-section">
+        <div
+            style="padding-top:80px;min-height:200px;background:linear-gradient(180deg,rgba(30,95,196,0.1),transparent);display:flex;align-items:center;">
+            <div class="container" style="padding:60px 24px 40px;">
+                <div class="section-tag">Services</div>
+                <h1 class="section-title">Our <span>Repair & IT Services</span></h1>
+                <p class="section-subtitle">Comprehensive laptop, computer, and IT services at competitive prices with
+                    90-day warranty.</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <!-- DETAILED SERVICES -->
+                <div class="service-detail">
+                    <div class="sd-header">
+                        <div class="sd-icon"><i class="fas fa-laptop"></i></div>
+                        <div>
+                            <div class="sd-title">Laptop Repair</div>
+                            <div class="sd-price">Starting from ₹499</div>
+                        </div>
+                    </div>
+                    <p style="color:var(--gray);margin-bottom:20px;">Complete hardware diagnosis and repair for all
+                        laptop brands. From power issues to motherboard-level component repair — we fix it all.</p>
+                    <div class="sd-body">
+                        <ul class="sd-list">
+                            <li>Motherboard repair & component-level soldering</li>
+                            <li>Power jack & charging port repair</li>
+                            <li>Overheating & fan replacement</li>
+                            <li>Battery replacement & calibration</li>
+                            <li>Hinge repair & frame damage</li>
+                            <li>Touchpad & keyboard issues</li>
+                        </ul>
+                        <div class="sd-benefits">
+                            <h5>Service Benefits</h5>
+                            <ul class="sd-list">
+                                <li>90-day hardware warranty</li>
+                                <li>OEM quality replacement parts</li>
+                                <li>Free diagnosis before repair</li>
+                                <li>Same-day service available</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail">
+                    <div class="sd-header">
+                        <div class="sd-icon"><i class="fas fa-tv"></i></div>
+                        <div>
+                            <div class="sd-title">Screen Replacement</div>
+                            <div class="sd-price">Starting from ₹1,499</div>
+                        </div>
+                    </div>
+                    <p style="color:var(--gray);margin-bottom:20px;">Professional screen replacement for cracked,
+                        flickering, dim, or completely dead displays across all laptop models.</p>
+                    <div class="sd-body">
+                        <ul class="sd-list">
+                            <li>Cracked & shattered screen replacement</li>
+                            <li>Flickering & display glitch repair</li>
+                            <li>Backlight & inverter replacement</li>
+                            <li>Dead pixel & color issue fix</li>
+                            <li>Touch screen digitizer replacement</li>
+                            <li>IPS / OLED / TN panel upgrade</li>
+                        </ul>
+                        <div class="sd-benefits">
+                            <h5>Service Benefits</h5>
+                            <ul class="sd-list">
+                                <li>Genuine OEM panels only</li>
+                                <li>60-day screen warranty</li>
+                                <li>Completed in 2–3 hours</li>
+                                <li>All major brands supported</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail">
+                    <div class="sd-header">
+                        <div class="sd-icon"><i class="fas fa-memory"></i></div>
+                        <div>
+                            <div class="sd-title">Hardware Upgrade</div>
+                            <div class="sd-price">Starting from ₹799</div>
+                        </div>
+                    </div>
+                    <p style="color:var(--gray);margin-bottom:20px;">Boost your device performance with professional
+                        hardware upgrades. Double or triple your laptop's speed with SSD and RAM upgrades.</p>
+                    <div class="sd-body">
+                        <ul class="sd-list">
+                            <li>SSD installation (SATA & NVMe)</li>
+                            <li>RAM upgrade (8GB / 16GB / 32GB)</li>
+                            <li>HDD to SSD migration with data</li>
+                            <li>Thermal paste replacement</li>
+                            <li>GPU & dedicated graphics issues</li>
+                            <li>Optical drive to SSD conversion</li>
+                        </ul>
+                        <div class="sd-benefits">
+                            <h5>Service Benefits</h5>
+                            <ul class="sd-list">
+                                <li>Up to 10x faster boot speed</li>
+                                <li>Full data migration included</li>
+                                <li>Compatible part recommendation</li>
+                                <li>Performance benchmark testing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail">
+                    <div class="sd-header">
+                        <div class="sd-icon"><i class="fas fa-windows"></i></div>
+                        <div>
+                            <div class="sd-title">Software Services</div>
+                            <div class="sd-price">Starting from ₹299</div>
+                        </div>
+                    </div>
+                    <p style="color:var(--gray);margin-bottom:20px;">Complete software solutions from OS installation to
+                        malware removal and driver setup — ensuring your system runs at its best.</p>
+                    <div class="sd-body">
+                        <ul class="sd-list">
+                            <li>Windows 10 / 11 fresh installation</li>
+                            <li>Virus & malware complete removal</li>
+                            <li>Driver installation & updates</li>
+                            <li>Software installation & licensing</li>
+                            <li>System optimization & cleanup</li>
+                            <li>Office 365 & productivity apps setup</li>
+                        </ul>
+                        <div class="sd-benefits">
+                            <h5>Service Benefits</h5>
+                            <ul class="sd-list">
+                                <li>30-day software warranty</li>
+                                <li>Licensed software only</li>
+                                <li>Remote support available</li>
+                                <li>Free antivirus recommendation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail">
+                    <div class="sd-header">
+                        <div class="sd-icon"><i class="fas fa-database"></i></div>
+                        <div>
+                            <div class="sd-title">Data Recovery</div>
+                            <div class="sd-price">Starting from ₹999</div>
+                        </div>
+                    </div>
+                    <p style="color:var(--gray);margin-bottom:20px;">Advanced data recovery from crashed hard drives,
+                        corrupted storage, accidental deletion, and formatted drives using professional tools.</p>
+                    <div class="sd-body">
+                        <ul class="sd-list">
+                            <li>Accidental deletion recovery</li>
+                            <li>Hard drive failure recovery</li>
+                            <li>Corrupted partition recovery</li>
+                            <li>Formatted drive data rescue</li>
+                            <li>SSD & NAND chip recovery</li>
+                            <li>Pen drive / SD card recovery</li>
+                        </ul>
+                        <div class="sd-benefits">
+                            <h5>Service Benefits</h5>
+                            <ul class="sd-list">
+                                <li>No data, no charge policy</li>
+                                <li>Confidential & secure process</li>
+                                <li>Up to 98% recovery success rate</li>
+                                <li>Fast 24-hour turnaround</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail">
+                    <div class="sd-header">
+                        <div class="sd-icon"><i class="fas fa-network-wired"></i></div>
+                        <div>
+                            <div class="sd-title">Networking Solutions</div>
+                            <div class="sd-price">Starting from ₹1,499</div>
+                        </div>
+                    </div>
+                    <p style="color:var(--gray);margin-bottom:20px;">Professional network setup and maintenance for
+                        homes and offices — from simple WiFi router configuration to enterprise LAN infrastructure.</p>
+                    <div class="sd-body">
+                        <ul class="sd-list">
+                            <li>WiFi router setup & configuration</li>
+                            <li>Office LAN / structured cabling</li>
+                            <li>Network troubleshooting</li>
+                            <li>Firewall & security setup</li>
+                            <li>VPN configuration</li>
+                            <li>Server installation & management</li>
+                        </ul>
+                        <div class="sd-benefits">
+                            <h5>Service Benefits</h5>
+                            <ul class="sd-list">
+                                <li>AMC plans available</li>
+                                <li>On-site installation</li>
+                                <li>24/7 network monitoring</li>
+                                <li>Enterprise-grade solutions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRICE TABLE -->
+                <div style="margin-top:60px;">
+                    <div class="section-tag">Pricing</div>
+                    <h2 class="section-title" style="margin-bottom:30px;">Repair Price <span>Estimate</span></h2>
+                    <div class="table-wrap">
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Service</th>
+                                    <th>Description</th>
+                                    <th>Price Range</th>
+                                    <th>Time</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Screen Replacement</td>
+                                    <td>LCD/LED laptop display</td>
+                                    <td class="price-val">₹1,499 – ₹4,999</td>
+                                    <td>2–3 hrs</td>
+                                    <td><span class="price-badge badge-pop">Popular</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Battery Replacement</td>
+                                    <td>Genuine battery cell</td>
+                                    <td class="price-val">₹999 – ₹2,499</td>
+                                    <td>1 hr</td>
+                                    <td><span class="price-badge badge-pop">Popular</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Keyboard Replacement</td>
+                                    <td>Full keyboard assembly</td>
+                                    <td class="price-val">₹699 – ₹1,999</td>
+                                    <td>1–2 hrs</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>SSD Installation</td>
+                                    <td>256GB – 1TB SSD</td>
+                                    <td class="price-val">₹1,999 – ₹6,999</td>
+                                    <td>1–2 hrs</td>
+                                    <td><span class="price-badge badge-new">Best Value</span></td>
+                                </tr>
+                                <tr>
+                                    <td>RAM Upgrade</td>
+                                    <td>8GB – 32GB DDR4</td>
+                                    <td class="price-val">₹1,499 – ₹5,999</td>
+                                    <td>30 min</td>
+                                    <td><span class="price-badge badge-new">Best Value</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Virus Removal</td>
+                                    <td>Complete malware cleanup</td>
+                                    <td class="price-val">₹299 – ₹599</td>
+                                    <td>2–3 hrs</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Windows Installation</td>
+                                    <td>Fresh OS + drivers</td>
+                                    <td class="price-val">₹499 – ₹799</td>
+                                    <td>1–2 hrs</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Data Recovery</td>
+                                    <td>HDD / SSD recovery</td>
+                                    <td class="price-val">₹999 – ₹4,999</td>
+                                    <td>24 hrs</td>
+                                    <td><span class="price-badge badge-pop">Popular</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Motherboard Repair</td>
+                                    <td>Component-level repair</td>
+                                    <td class="price-val">₹999 – ₹3,999</td>
+                                    <td>24–48 hrs</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>Charging Port Repair</td>
+                                    <td>DC jack replacement</td>
+                                    <td class="price-val">₹499 – ₹1,499</td>
+                                    <td>2 hrs</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>WiFi Setup (Home)</td>
+                                    <td>Router + configuration</td>
+                                    <td class="price-val">₹499 – ₹999</td>
+                                    <td>1 hr</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <td>AMC Package</td>
+                                    <td>Annual maintenance contract</td>
+                                    <td class="price-val">₹2,999 / year</td>
+                                    <td>Ongoing</td>
+                                    <td><span class="price-badge badge-new">New</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p style="color:var(--gray-dark);font-size:0.8rem;margin-top:12px;">* Prices are estimates. Final
+                        quote provided after free diagnosis. Prices vary by brand and model.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════ BOOKING PAGE -->
+    <div id="booking-page" class="page-section">
+        <div style="padding-top:80px;background:linear-gradient(180deg,rgba(30,95,196,0.1),transparent);">
+            <div class="container" style="padding:60px 24px 40px;">
+                <div class="section-tag">Book a Repair</div>
+                <h1 class="section-title">Request <span>Repair Service</span></h1>
+                <p class="section-subtitle">Fill in the form below and our team will contact you within 30 minutes to
+                    confirm your appointment.</p>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container">
+                <div class="grid-2" style="align-items:start;gap:48px;">
+                    <div class="form-card">
+                        <h3 style="font-family:'Exo 2',sans-serif;font-weight:800;font-size:1.4rem;margin-bottom:28px;">
+                            Repair Request Form</h3>
+                        <div class="form-grid" id="bookingForm">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" placeholder="Your full name" id="f-name">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number *</label>
+                                <input type="tel" placeholder="+91 99999 99999" id="f-phone">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="you@example.com" id="f-email">
+                            </div>
+                            <div class="form-group">
+                                <label>Device Type *</label>
+                                <select id="f-device">
+                                    <option value="">Select Device</option>
+                                    <option>Laptop</option>
+                                    <option>Desktop PC</option>
+                                    <option>MacBook</option>
+                                    <option>All-in-One PC</option>
+                                    <option>Printer</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Device Brand</label>
+                                <select id="f-brand">
+                                    <option value="">Select Brand</option>
+                                    <option>Dell</option>
+                                    <option>HP</option>
+                                    <option>Lenovo</option>
+                                    <option>Asus</option>
+                                    <option>Acer</option>
+                                    <option>Apple</option>
+                                    <option>Samsung</option>
+                                    <option>MSI</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Preferred Date</label>
+                                <input type="date" id="f-date">
+                            </div>
+                            <div class="form-group full">
+                                <label>Problem Description *</label>
+                                <textarea placeholder="Describe the issue you're facing with your device..."
+                                    id="f-problem"></textarea>
+                            </div>
+                            <div class="form-group full">
+                                <label>Upload Device Photo (Optional)</label>
+                                <div class="file-upload" onclick="document.getElementById('fileInput').click()">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <p><span>Click to upload</span> or drag and drop</p>
+                                    <p>PNG, JPG, WEBP up to 10MB</p>
+                                    <input type="file" id="fileInput" accept="image/*" onchange="updateFileName(this)">
+                                </div>
+                                <p id="fileName" style="color:var(--orange);font-size:0.8rem;margin-top:6px;"></p>
+                            </div>
+                            <div class="form-group full">
+                                <button class="btn btn-primary" style="width:100%;justify-content:center;padding:15px;"
+                                    onclick="submitBooking()">
+                                    <i class="fas fa-paper-plane"></i> Request Repair
+                                </button>
+                            </div>
+                        </div>
+                        <div class="success-msg" id="successMsg">
+                            <i class="fas fa-check-circle" style="font-size:1.5rem;"></i>
+                            <div>
+                                <strong>Request Submitted Successfully!</strong><br>
+                                <span style="font-weight:400;font-size:0.88rem;">Our team will call you within 30
+                                    minutes to confirm.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="contact-card" style="margin-bottom:20px;">
+                            <h4 style="font-family:'Exo 2',sans-serif;font-weight:700;margin-bottom:16px;">Why Book With
+                                Us?</h4>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fas fa-clock"></i></div>
+                                <div>
+                                    <div class="ci-label">Quick Response</div>
+                                    <div class="ci-value">We call back within 30 minutes of booking</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fas fa-stethoscope"></i></div>
+                                <div>
+                                    <div class="ci-label">Free Diagnosis</div>
+                                    <div class="ci-value">No charge for device inspection & quote</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fas fa-shield-alt"></i></div>
+                                <div>
+                                    <div class="ci-label">90-Day Warranty</div>
+                                    <div class="ci-value">All repairs backed by our guarantee</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fas fa-money-bill-wave"></i></div>
+                                <div>
+                                    <div class="ci-label">Transparent Pricing</div>
+                                    <div class="ci-value">Fixed quote before any work starts</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <h4 style="font-family:'Exo 2',sans-serif;font-weight:700;margin-bottom:16px;">Need
+                                Immediate Help?</h4>
+                            <p style="color:var(--gray);font-size:0.88rem;margin-bottom:16px;">Call us directly or send
+                                a WhatsApp message for fastest response.</p>
+                            <a href="tel:+919999999999" class="btn btn-primary"
+                                style="width:100%;justify-content:center;margin-bottom:12px;"><i
+                                    class="fas fa-phone"></i> Call: +91 99999 99999</a>
+                            <a href="https://wa.me/919999999999" class="whatsapp-btn"
+                                style="width:100%;justify-content:center;"><i class="fab fa-whatsapp"></i> WhatsApp Us
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════ CONTACT PAGE -->
+    <div id="contact-page" class="page-section">
+        <div style="padding-top:80px;background:linear-gradient(180deg,rgba(30,95,196,0.1),transparent);">
+            <div class="container" style="padding:60px 24px 40px;">
+                <div class="section-tag">Get In Touch</div>
+                <h1 class="section-title">Contact <span>Us</span></h1>
+                <p class="section-subtitle">Visit our shop, call us, or send a message. We're here Monday to Saturday,
+                    10 AM – 8 PM.</p>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div>
+                        <div class="contact-card">
+                            <h4 style="font-family:'Exo 2',sans-serif;font-weight:700;margin-bottom:4px;">Contact
+                                Information</h4>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <div class="ci-label">Shop Address</div>
+                                    <div class="ci-value">Shop No. 12, Tech Market Complex,<br>Civil Lines, Kanpur –
+                                        208001, UP, India</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fas fa-phone"></i></div>
+                                <div>
+                                    <div class="ci-label">Phone / Call</div>
+                                    <div class="ci-value"><a href="tel:+919999999999"
+                                            style="color:var(--white);text-decoration:none;">+91 99999 99999</a></div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fab fa-whatsapp"></i></div>
+                                <div>
+                                    <div class="ci-label">WhatsApp</div>
+                                    <div class="ci-value"><a href="https://wa.me/919999999999"
+                                            style="color:var(--white);text-decoration:none;">+91 99999 99999</a></div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <div class="ci-label">Email</div>
+                                    <div class="ci-value"><a href="mailto:info@indusitsolution.in"
+                                            style="color:var(--white);text-decoration:none;">info@indusitsolution.in</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-item" style="border-bottom:none;">
+                                <div class="ci-icon"><i class="fas fa-globe"></i></div>
+                                <div>
+                                    <div class="ci-label">Website</div>
+                                    <div class="ci-value">www.indusitsolution.in</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <h4 style="font-family:'Exo 2',sans-serif;font-weight:700;margin-bottom:16px;"><i
+                                    class="fas fa-clock" style="color:var(--orange);margin-right:8px;"></i>Business
+                                Hours</h4>
+                            <div class="hours-grid">
+                                <div class="hour-row"><span class="hour-day">Monday</span><span class="hour-time">10 AM
+                                        – 8 PM</span></div>
+                                <div class="hour-row"><span class="hour-day">Tuesday</span><span class="hour-time">10 AM
+                                        – 8 PM</span></div>
+                                <div class="hour-row"><span class="hour-day">Wednesday</span><span class="hour-time">10
+                                        AM – 8 PM</span></div>
+                                <div class="hour-row"><span class="hour-day">Thursday</span><span class="hour-time">10
+                                        AM – 8 PM</span></div>
+                                <div class="hour-row"><span class="hour-day">Friday</span><span class="hour-time">10 AM
+                                        – 8 PM</span></div>
+                                <div class="hour-row"><span class="hour-day">Saturday</span><span class="hour-time">10
+                                        AM – 8 PM</span></div>
+                                <div class="hour-row" style="grid-column:1/-1;"><span
+                                        class="hour-day">Sunday</span><span class="hour-closed">Closed</span></div>
+                            </div>
+                            <a href="https://wa.me/919999999999?text=Hello! I need laptop repair service."
+                                class="whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Chat on
+                                WhatsApp</a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="map-box" style="margin-bottom:24px;">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p><strong>Shop No. 12, Tech Market Complex</strong></p>
+                                <p>Civil Lines, Kanpur – 208001</p>
+                                <small>Uttar Pradesh, India</small>
+                                <br>
+                                <a href="https://maps.google.com/?q=Kanpur+Civil+Lines" target="_blank"
+                                    class="btn btn-outline" style="margin-top:10px;"><i class="fas fa-directions"></i>
+                                    Get Directions</a>
+                            </div>
+                        </div>
+                        <!-- Contact Form -->
+                        <div class="form-card">
+                            <h4 style="font-family:'Exo 2',sans-serif;font-weight:700;margin-bottom:20px;">Send Us a
+                                Message</h4>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Your Name</label>
+                                    <input type="text" placeholder="Full name" id="c-name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" placeholder="+91 XXXXX XXXXX" id="c-phone">
+                                </div>
+                                <div class="form-group full">
+                                    <label>Email Address</label>
+                                    <input type="email" placeholder="your@email.com" id="c-email">
+                                </div>
+                                <div class="form-group full">
+                                    <label>Message</label>
+                                    <textarea placeholder="How can we help you?" id="c-msg"
+                                        style="min-height:100px;"></textarea>
+                                </div>
+                                <div class="form-group full">
+                                    <button class="btn btn-primary" style="width:100%;justify-content:center;"
+                                        onclick="submitContact()"><i class="fas fa-paper-plane"></i> Send
+                                        Message</button>
+                                </div>
+                            </div>
+                            <div class="success-msg" id="contactSuccess">
+                                <i class="fas fa-check-circle" style="font-size:1.5rem;"></i>
+                                <div><strong>Message Sent!</strong><br><span
+                                        style="font-weight:400;font-size:0.88rem;">We'll get back to you within 2
+                                        hours.</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════ BLOG PAGE -->
+    <div id="blog-page" class="page-section">
+        <div style="padding-top:80px;background:linear-gradient(180deg,rgba(30,95,196,0.1),transparent);">
+            <div class="container" style="padding:60px 24px 40px;">
+                <div class="section-tag">Tech Blog</div>
+                <h1 class="section-title">IT Tips & <span>Repair Guides</span></h1>
+                <p class="section-subtitle">Expert advice, repair tips, and tech guides to help you get the most out of
+                    your devices.</p>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container">
+                <div class="grid-3">
+                    <div class="blog-card">
+                        <div class="blog-img"><i class="fas fa-tachometer-alt"></i></div>
+                        <div class="blog-body">
+                            <div class="blog-cat">Performance Tips</div>
+                            <div class="blog-title">How to Fix a Slow Laptop: 10 Proven Methods</div>
+                            <div class="blog-excerpt">Is your laptop crawling at a snail's pace? Discover the top causes
+                                of laptop slowness and easy fixes — from cleaning startup programs to upgrading to SSD.
+                            </div>
+                            <div class="blog-meta">
+                                <span><i class="fas fa-calendar" style="margin-right:5px;color:var(--orange)"></i>Jan
+                                    15, 2026</span>
+                                <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img"><i class="fas fa-exclamation-triangle"></i></div>
+                        <div class="blog-body">
+                            <div class="blog-cat">Repair Guide</div>
+                            <div class="blog-title">7 Warning Signs Your Laptop Needs Repair</div>
+                            <div class="blog-excerpt">Don't wait until your laptop completely dies! Learn the early
+                                warning signs — from overheating and battery drain to strange noises and blue screen
+                                errors.</div>
+                            <div class="blog-meta">
+                                <span><i class="fas fa-calendar" style="margin-right:5px;color:var(--orange)"></i>Feb
+                                    03, 2026</span>
+                                <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img"><i class="fas fa-hdd"></i></div>
+                        <div class="blog-body">
+                            <div class="blog-cat">Hardware Guide</div>
+                            <div class="blog-title">SSD vs HDD: Which Storage Is Right for You?</div>
+                            <div class="blog-excerpt">Confused about SSD vs HDD? We break down the key differences in
+                                speed, durability, price, and lifespan so you can make the best upgrade decision for
+                                your laptop.</div>
+                            <div class="blog-meta">
+                                <span><i class="fas fa-calendar" style="margin-right:5px;color:var(--orange)"></i>Feb
+                                    18, 2026</span>
+                                <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img"><i class="fas fa-shield-virus"></i></div>
+                        <div class="blog-body">
+                            <div class="blog-cat">Security</div>
+                            <div class="blog-title">How to Protect Your Laptop From Viruses in 2026</div>
+                            <div class="blog-excerpt">Malware, ransomware, and phishing attacks are on the rise. Learn
+                                the best free and paid antivirus tools and safety habits to keep your data protected.
+                            </div>
+                            <div class="blog-meta">
+                                <span><i class="fas fa-calendar" style="margin-right:5px;color:var(--orange)"></i>Mar
+                                    01, 2026</span>
+                                <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img"><i class="fas fa-battery-half"></i></div>
+                        <div class="blog-body">
+                            <div class="blog-cat">Battery Care</div>
+                            <div class="blog-title">How to Extend Your Laptop Battery Life</div>
+                            <div class="blog-excerpt">Laptop battery draining fast? Learn the dos and don'ts of battery
+                                maintenance, charging habits, and when it's time to replace your battery for optimal
+                                performance.</div>
+                            <div class="blog-meta">
+                                <span><i class="fas fa-calendar" style="margin-right:5px;color:var(--orange)"></i>Mar
+                                    05, 2026</span>
+                                <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img"><i class="fas fa-redo-alt"></i></div>
+                        <div class="blog-body">
+                            <div class="blog-cat">Data Safety</div>
+                            <div class="blog-title">What To Do When Your Hard Drive Fails</div>
+                            <div class="blog-excerpt">A hard drive failure can be catastrophic. We walk you through the
+                                immediate steps to take, and how professional data recovery can save your important
+                                files.</div>
+                            <div class="blog-meta">
+                                <span><i class="fas fa-calendar" style="margin-right:5px;color:var(--orange)"></i>Mar
+                                    06, 2026</span>
+                                <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════ FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" onclick="showPage('home')" class="nav-logo" style="display:inline-flex;">
+                        <div class="logo-icon"><i class="fas fa-microchip"></i></div>
+                        <div>
+                            <div class="logo-text">Indus IT Solution</div>
+                            <div class="logo-sub">Repair · Upgrade · Recover</div>
+                        </div>
+                    </a>
+                    <p>Your trusted laptop & computer repair center. We provide fast, reliable, and affordable IT
+                        services with genuine parts and a 90-day warranty on all repairs.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/919999999999" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-heading">Quick Links</div>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                        <li><a href="#" onclick="showPage('services')">Services</a></li>
+                        <li><a href="#" onclick="showPage('blog')">Blog</a></li>
+                        <li><a href="#" onclick="showPage('booking')">Book Repair</a></li>
+                        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading">Services</div>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showPage('services')">Laptop Repair</a></li>
+                        <li><a href="#" onclick="showPage('services')">Screen Replacement</a></li>
+                        <li><a href="#" onclick="showPage('services')">Data Recovery</a></li>
+                        <li><a href="#" onclick="showPage('services')">Virus Removal</a></li>
+                        <li><a href="#" onclick="showPage('services')">Hardware Upgrade</a></li>
+                        <li><a href="#" onclick="showPage('services')">Networking</a></li>
+                        <li><a href="#" onclick="showPage('services')">Printer Repair</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading">Contact Info</div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Shop No. 12, Tech Market Complex,<br>Civil Lines, Kanpur – 208001, UP</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 99999 99999</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@indusitsolution.in</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon – Sat: 10 AM – 8 PM<br>Sunday: Closed</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">© 2026 <span>Indus IT Solution</span>. All Rights Reserved. | Laptop Repair
+                    Near Me | Computer Repair Service Kanpur</div>
+                <div style="display:flex;gap:16px;flex-wrap:wrap;">
+                    <a href="#" style="color:var(--gray-dark);text-decoration:none;font-size:0.8rem;">Privacy Policy</a>
+                    <a href="#" style="color:var(--gray-dark);text-decoration:none;font-size:0.8rem;">Terms of
+                        Service</a>
+                    <a href="#" style="color:var(--gray-dark);text-decoration:none;font-size:0.8rem;">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
